@@ -1,0 +1,32 @@
+{
+  "name": "optic2000-mvp",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Plateforme Optic 2000 MVP - Réductions exclusives pour clubs partenaires",
+  "author": "Optic 2000",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "vite"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "lucide-react": "^0.263.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.3",
+    "vite": "^4.3.9"
+  },
+  "keywords": [
+    "optic",
+    "2000",
+    "réductions",
+    "clubs",
+    "sports",
+    "lunettes",
+    "mvp"
+  ]
+}
